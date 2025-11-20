@@ -1,0 +1,48 @@
+# === SBT ===
+target/
+project/target/
+project/project/
+.bsp/
+
+# === Metals / Bloop (VS Code Scala plugin) ===
+.metals/
+.bloop/
+
+# === IntelliJ ===
+.idea/
+*.iml
+out/
+
+# === MacOS garbage ===
+.DS_Store
+
+# === Logs ===
+*.log
+
+# === Env variables / secrets ===
+.env
+*.env
+.env.*
+# Avoid committing your Spotify Token
+SPOTIFY_TOKEN
+
+# === Other caches ===
+.cache/
+.history/
+dist/
+
+# === Scala Metals workspace folders ===
+.vscode/
+
+# === SBT logs ===
+.sbtserver/
+
+# === Common build files ===
+*.class
+*.jar
+*.war
+*.zip
+
+# === sbt coursier cache ===
+.coursier/
+
